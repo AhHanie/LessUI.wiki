@@ -31,7 +31,7 @@ width | float? | null | Fixed width
 height | float? | null | Fixed height
 widthMode | SizeMode? | null | Width sizing mode
 heightMode | SizeMode? | null | Height sizing mode
-alignment | Align? | null | Element alignment
+alignment | Align? | null | Element alignment in Grid layout
 showBorders | bool? | null | Whether to show borders
 borderColor | Color? | null | Border color
 borderThickness | int? | null | Border thickness
