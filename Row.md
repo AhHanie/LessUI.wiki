@@ -100,7 +100,6 @@ spacedRow.AddChild(new Button("Previous"))
 <ul>
 <li>Row height equals the tallest child element</li>
 <li>All children are positioned at the same Y coordinate (top-aligned within the row)</li>
-<li>Use child element <code>alignment</code> property if different vertical positioning is needed</li>
 </ul></body></html><!--EndFragment-->
 </body>
 </html>
