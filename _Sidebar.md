@@ -1,6 +1,6 @@
 ## [Home](Home)
 ## [Quick Start](Quick-Start)  
-## [API Reference](API-Reference)
+## API Reference
 
 ### Containers
 * [Canvas](Canvas)
