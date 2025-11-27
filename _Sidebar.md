@@ -19,6 +19,7 @@
 * [Dropdown](Dropdown)
 * [Empty](Empty)
 * [FloatRangeSlider](FloatRangeSlider)
+* [Icon](Icon)
 * [IntRangeSlider](IntRangeSlider)
 * [Label](Label)
 * [Line](Line)
